@@ -101,7 +101,10 @@ class TicketPricingTest {
         "30, false, 9, 10000",
         "30, false, 10, 8500",
         "30, true, 1, 12000",
-        "30, true, 10, 10200"
+        "30, true, 10, 10200",
+        "12, true, 1, 6000",
+        "70, true, 1, 4800",
+        "12, true, 10, 5100"
     })
     void finalPriceAtBoundaries(int age, boolean weekend, int groupSize, int expected) {
         assertEquals(expected, tp.finalPrice(age, weekend, groupSize));
